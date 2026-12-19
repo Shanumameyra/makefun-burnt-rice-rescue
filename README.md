@@ -9,4 +9,6 @@ to `/output/entry.txt` for rescuing the edible top layer of a scorched pot of
 rice — stop the scorch without stirring, skim shallowly leaving a buffer layer
 over the crust, then let a bread slice absorb the burnt smell before fluffing.
 
+Bounty: https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea
+
 Run: `python3 -P -s main.py`
